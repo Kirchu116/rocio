@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.6.apk">Descargar Rocío 4.6 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.7.apk">Descargar Rocío 4.7 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -30,12 +30,12 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 4.6
+## Lo nuevo de la 4.7
 
-- Rocío ahora también en inglés, portugués, francés, italiano y alemán: sigue el idioma de tu teléfono o lo eliges tú.
-- El traductor de letras trabaja solo: reconoce el idioma, baja su paquete una vez y lo guarda para las próximas canciones.
-- Las letras se traducen a 17 idiomas, no solo al español.
-- Correcciones visuales en todas las pantallas, en celular y tablet.
+- Lo que corriges en una canción (título, artista, álbum y año) también se guarda en su archivo: se queda aunque quites Rocío, y las demás apps lo ven.
+- El cristal líquido ya no se pinta con colores que no son de la canción, y pide mucho menos a la gráfica.
+- Corrige que el reproductor se quedara congelado a la mitad al abrirse.
+- Letras, tiempos y botones que se encimaban o no se leían, sobre todo en la tablet acostada.
 
 <!-- /nuevo -->
 
@@ -142,7 +142,8 @@ Toca cada parte para abrirla.
 - Canciones, álbumes, artistas, carpetas y listas, con ocho órdenes en los dos sentidos y una barra para bajar rápido.
 - Listas con carátula, sugerencias, orden a mano y selección de varias canciones.
 - Oculta los audios de WhatsApp, de otras apps y los muy cortos.
-- Corrige título, artista, álbum y carátula sin tocar tus archivos.
+- Corrige título, artista, álbum y año, y guárdalos también en el archivo (MP3, FLAC, OPUS, OGG y M4A): se quedan aunque quites la app. La música no cambia, y se puede volver a los datos originales.
+- Cambia la carátula de cualquier canción; esa se queda dentro de Rocío.
 - Encuentra canciones repetidas y propone la copia de mejor calidad.
 - Puede eliminar canciones del teléfono, siempre con tu confirmación.
 - Información de cada canción: artistas, lanzamiento, género, calidad del archivo y veces que la has escuchado.

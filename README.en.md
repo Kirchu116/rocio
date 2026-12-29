@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.6.apk">Download Rocío 4.6 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.7.apk">Download Rocío 4.7 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -30,12 +30,12 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 4.6
+## New in 4.7
 
-- Rocío now speaks English, Portuguese, French, Italian and German: it follows your phone’s language, or you choose it.
-- The lyrics translator works on its own: it recognizes the language, downloads its pack once and keeps it for the next songs.
-- Lyrics can be translated into 17 languages, not just Spanish.
-- Visual fixes on every screen, on phone and tablet.
+- What you correct in a song (title, artist, album and year) is also saved in its file: it stays even if you remove Rocío, and other apps see it.
+- Liquid glass no longer picks up colors that aren't in the song, and it asks much less of the graphics chip.
+- Fixes the player freezing halfway while opening.
+- Lyrics, times and buttons that overlapped or were hard to read, especially on tablets in landscape.
 
 <!-- /nuevo -->
 
