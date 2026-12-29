@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/releases/latest/download/Rocio.apk">Descargar Rocío (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.5.apk">Descargar Rocío 4.5 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">
 <img src="imagenes/inicio.jpg" width="24%" alt="Pantalla de inicio con mezclas y selección rápida">
@@ -24,6 +24,16 @@
 - **Hecha a tu gusto.** 15 barras de avance, 6 estilos de inicio, 12 entradas, materiales de vidrio, letras, colores y gestos.
 - **Celular y tablet.** Diseños propios para vertical y horizontal, y vinculación entre tus equipos por Wi‑Fi.
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
+
+<!-- nuevo -->
+## Lo nuevo de la 4.5
+
+- El logo nuevo, la gota con sus dos ondas, ya sale al compartir una letra en imagen o en video.
+- Las actualizaciones llegan a la app: Rocío las busca, las baja y tú solo tocas Instalar.
+- Tus equipos vinculados se pasan la versión nueva por Wi‑Fi, sin internet.
+- Se quitó ver videos de YouTube.
+
+<!-- /nuevo -->
 
 ## Cómo instalarla
 
