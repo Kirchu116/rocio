@@ -4,7 +4,9 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.5.apk">Descargar Rocío 4.5 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.6.apk">Descargar Rocío 4.6 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+
+<p align="center">Español · <a href="README.en.md">English</a></p>
 
 <p align="center">
 <img src="imagenes/inicio.jpg" width="24%" alt="Pantalla de inicio con mezclas y selección rápida">
@@ -17,21 +19,23 @@
 
 - **Tu música, sin streaming.** Toca los archivos guardados en tu equipo, con motor de FLAC propio, sin cortes entre canciones y con salida en bits intactos por USB.
 - **Cristal líquido de verdad.** El vidrio dobla la luz de lo que pasa detrás, también con video.
-- **Letras sincronizadas.** Las busca y las guarda. Se pintan palabra por palabra, con 24 maneras de moverse y traducción al español hecha en el teléfono.
+- **Letras sincronizadas.** Las busca y las guarda. Se pintan palabra por palabra, con 24 maneras de moverse.
+- **Traductor automático.** Reconoce el idioma de la letra y la pasa al tuyo dentro del teléfono: entiende 11 idiomas y traduce a 17.
 - **Automix.** Une las canciones como un DJ: iguala el tempo, cae en el compás y usa 18 transiciones distintas.
 - **Karaoke.** Baja o quita la voz, la batería, el bajo o lo demás, cada uno por separado.
 - **Canvas.** Videos en bucle de fondo, de internet o uno tuyo.
 - **Hecha a tu gusto.** 15 barras de avance, 6 estilos de inicio, 12 entradas, materiales de vidrio, letras, colores y gestos.
 - **Celular y tablet.** Diseños propios para vertical y horizontal, y vinculación entre tus equipos por Wi‑Fi.
+- **En seis idiomas.** Español, inglés, portugués, francés, italiano y alemán.
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 4.5
+## Lo nuevo de la 4.6
 
-- El logo nuevo, la gota con sus dos ondas, ya sale al compartir una letra en imagen o en video.
-- Las actualizaciones llegan a la app: Rocío las busca, las baja y tú solo tocas Instalar.
-- Tus equipos vinculados se pasan la versión nueva por Wi‑Fi, sin internet.
-- Se quitó ver videos de YouTube.
+- Rocío ahora también en inglés, portugués, francés, italiano y alemán: sigue el idioma de tu teléfono o lo eliges tú.
+- El traductor de letras trabaja solo: reconoce el idioma, baja su paquete una vez y lo guarda para las próximas canciones.
+- Las letras se traducen a 17 idiomas, no solo al español.
+- Correcciones visuales en todas las pantallas, en celular y tablet.
 
 <!-- /nuevo -->
 
@@ -79,7 +83,8 @@ Toca cada parte para abrirla.
 - Palabra por palabra cuando existe, con duetos y coros.
 - 24 movimientos: barrido, letra por letra, ola, marea, rebote, neón, máquina de escribir y más.
 - Si una letra viene corrida, Rocío escucha la canción y la acomoda. También puedes moverla con un toque o marcar tú cada verso.
-- Traducción al español dentro del teléfono: solo baja una vez el paquete de cada idioma.
+- Traductor automático: reconoce letras en español, inglés, portugués, francés, italiano, alemán, japonés, coreano, chino, ruso y árabe. La primera vez baja el paquete de ese idioma (de 20 a 37 MB) y lo guarda; las siguientes canciones se traducen solas y sin internet.
+- Se traduce al idioma de la app o al que elijas de 17: los seis de la app, más neerlandés, polaco, rumano, turco, indonesio, vietnamita, ruso, ucraniano, japonés, coreano y chino.
 - Pronunciación del japonés debajo de cada verso.
 - Compartir letra como imagen o como video con la música. Eliges párrafos o versos sueltos, el estilo, el fondo y la forma, y los videos largos se parten para los estados de WhatsApp.
 
@@ -112,6 +117,7 @@ Toca cada parte para abrirla.
 - 6 estilos de inicio: Todo junto, Atajos, Destacados, Rápido, Mezclas y Ambiente. Cada sección se mueve, se apaga o cambia de tamaño.
 - 12 animaciones de entrada con el logo.
 - 10 combinaciones listas, y puedes guardar y compartir las tuyas.
+- La app sigue el idioma de tu teléfono, o eliges uno de los seis.
 - 8 tipos de letra, tema, colores, redondez y rapidez de las animaciones.
 - Gestos a tu elección al tocar, tocar dos veces, deslizar o dejar presionado.
 - Pantalla a 30, 60, 120 Hz o más, si tu equipo lo permite.
@@ -171,7 +177,7 @@ Rocío no tiene cuentas, anuncios ni estadísticas. Tu música y tu registro no 
 - **Canvas y portadas:** el título, el artista y el álbum, a Apple. A Spotify o Tidal, solo si entras con tu cuenta; la contraseña se escribe en la página de ellos y Rocío no la lee.
 - **Información de una canción:** el título y el artista, a Deezer y Apple.
 - **Fondos libres:** el tema que elijas, a Wikimedia Commons.
-- **Descargas de una sola vez:** los paquetes del traductor y el separador del karaoke.
+- **Descargas de una sola vez:** los paquetes de idiomas del traductor y el separador del karaoke.
 - **Actualizaciones:** pregunta a GitHub cuál es la última versión.
 
 Las búsquedas se apagan en Ajustes.
