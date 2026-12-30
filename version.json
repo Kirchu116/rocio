@@ -1,13 +1,13 @@
 {
- "v": "4.8",
- "t": 10691621,
- "h": "b6b06ee712472de6d8c91275ba40dba09668a035ca1ab3a5ef0691e1da944a8c",
- "notas": "- La pantalla va primero: mientras deslizas o abres el reproductor, lo que Rocío calcula de fondo espera su turno.\n- Abrir y cerrar el reproductor con un canvas pesa menos, y las barras de avance que ondean también.\n- El diagnóstico ahora dice qué estaba trabajando cuando algo se traba.",
+ "v": "4.9",
+ "t": 10695717,
+ "h": "46edeab19782aea6b0fa00f2bd7274589fd35d8457bd8227d2cba72aaef4fbeb",
+ "notas": "- El canvas a pantalla completa ya no va a saltos: si la gráfica no alcanza, el fondo se dibuja con menos puntos. La letra y los botones siguen igual de nítidos.\n- Cada canción nueva se escucha una sola vez para la onda y para Automix, con pausas, en lugar de dos a la vez y a toda prisa.\n- Al abrir, la sincronización entre equipos espera a que la pantalla esté quieta.",
  "idiomas": {
-  "de": "- Der Bildschirm hat Vorrang: Während du scrollst oder den Player öffnest, wartet alles, was Rocío im Hintergrund berechnet.\n- Das Öffnen und Schließen des Players mit Canvas ist leichter geworden, ebenso die welligen Fortschrittsbalken.\n- Die Diagnose zeigt jetzt, was gearbeitet hat, wenn etwas ruckelt.",
-  "en": "- The screen comes first: while you scroll or open the player, whatever Rocío works out in the background waits its turn.\n- Opening and closing the player with a canvas is lighter, and so are the wavy progress bars.\n- Diagnostics now say what was working when something stutters.",
-  "fr": "- L'écran passe d'abord : pendant que vous faites défiler ou ouvrez le lecteur, ce que Rocío calcule en arrière-plan attend son tour.\n- Ouvrir et fermer le lecteur avec un canvas est plus léger, tout comme les barres de progression ondulées.\n- Le diagnostic indique maintenant ce qui travaillait quand ça saccade.",
-  "it": "- Prima lo schermo: mentre scorri o apri il lettore, quello che Rocío calcola in sottofondo aspetta il suo turno.\n- Aprire e chiudere il lettore con un canvas pesa meno, e anche le barre di avanzamento ondulate.\n- La diagnostica ora dice cosa stava lavorando quando qualcosa va a scatti.",
-  "pt": "- A tela vem primeiro: enquanto você desliza ou abre o reprodutor, o que o Rocío calcula em segundo plano espera a vez.\n- Abrir e fechar o reprodutor com um canvas ficou mais leve, e as barras de progresso onduladas também.\n- O diagnóstico agora diz o que estava trabalhando quando algo trava."
+  "de": "- Der Canvas im Vollbild ruckelt nicht mehr: Wenn der Grafikchip nicht mitkommt, wird der Hintergrund mit weniger Bildpunkten gezeichnet. Songtext und Tasten bleiben genauso scharf.\n- Jeder neue Song wird für Wellenform und Automix nur einmal und mit Pausen analysiert, statt zweimal gleichzeitig mit vollem Tempo.\n- Beim Öffnen wartet die Synchronisierung zwischen Geräten, bis sich auf dem Bildschirm nichts mehr bewegt.",
+  "en": "- Full-screen canvas no longer stutters: if the graphics chip can't keep up, the background is drawn with fewer pixels. Lyrics and buttons stay just as sharp.\n- Each new song is analyzed just once for the waveform and Automix, with pauses, instead of twice at full speed.\n- On opening, syncing between devices waits until the screen is still.",
+  "fr": "- Le canvas en plein écran ne saccade plus : si la puce graphique ne suit pas, le fond est dessiné avec moins de points. Les paroles et les boutons restent aussi nets.\n- Chaque nouveau morceau est analysé une seule fois pour l'onde et Automix, avec des pauses, au lieu de deux fois à toute vitesse.\n- À l'ouverture, la synchronisation entre appareils attend que l'écran soit immobile.",
+  "it": "- Il canvas a schermo intero non va più a scatti: se la grafica non ce la fa, lo sfondo si disegna con meno punti. Testo e pulsanti restano nitidi.\n- Ogni brano nuovo si analizza una volta sola per l'onda e per Automix, con delle pause, invece di due volte insieme e di fretta.\n- All'apertura, la sincronizzazione tra dispositivi aspetta che lo schermo sia fermo.",
+  "pt": "- O canvas em tela cheia não engasga mais: se a placa gráfica não dá conta, o fundo é desenhado com menos pontos. A letra e os botões continuam nítidos.\n- Cada música nova é analisada uma só vez para a onda e o Automix, com pausas, em vez de duas ao mesmo tempo e às pressas.\n- Ao abrir, a sincronização entre aparelhos espera a tela ficar parada."
  }
 }

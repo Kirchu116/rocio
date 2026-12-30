@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.8.apk">Download Rocío 4.8 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.9.apk">Download Rocío 4.9 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -30,11 +30,11 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 4.8
+## New in 4.9
 
-- The screen comes first: while you scroll or open the player, whatever Rocío works out in the background waits its turn.
-- Opening and closing the player with a canvas is lighter, and so are the wavy progress bars.
-- Diagnostics now say what was working when something stutters.
+- Full-screen canvas no longer stutters: if the graphics chip can't keep up, the background is drawn with fewer pixels. Lyrics and buttons stay just as sharp.
+- Each new song is analyzed just once for the waveform and Automix, with pauses, instead of twice at full speed.
+- On opening, syncing between devices waits until the screen is still.
 
 <!-- /nuevo -->
 
