@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.7.apk">Descargar Rocío 4.7 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-4.8.apk">Descargar Rocío 4.8 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -30,12 +30,11 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 4.7
+## Lo nuevo de la 4.8
 
-- Lo que corriges en una canción (título, artista, álbum y año) también se guarda en su archivo: se queda aunque quites Rocío, y las demás apps lo ven.
-- El cristal líquido ya no se pinta con colores que no son de la canción, y pide mucho menos a la gráfica.
-- Corrige que el reproductor se quedara congelado a la mitad al abrirse.
-- Letras, tiempos y botones que se encimaban o no se leían, sobre todo en la tablet acostada.
+- La pantalla va primero: mientras deslizas o abres el reproductor, lo que Rocío calcula de fondo espera su turno.
+- Abrir y cerrar el reproductor con un canvas pesa menos, y las barras de avance que ondean también.
+- El diagnóstico ahora dice qué estaba trabajando cuando algo se traba.
 
 <!-- /nuevo -->
 
