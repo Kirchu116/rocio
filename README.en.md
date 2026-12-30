@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.0.apk">Download Rocío 5.0 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.1.apk">Download Rocío 5.1 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -20,7 +20,7 @@
 - **Your music, no streaming.** Plays the files on your device, with its own FLAC engine, no gaps between songs and bit-perfect output over USB.
 - **Real liquid glass.** The glass bends the light of whatever is behind it, video included.
 - **Synced lyrics.** It finds and saves them. They light up word by word, with 24 ways of moving.
-- **Automatic translator.** Recognizes the language of the lyrics and turns them into yours, on your phone: it understands 11 languages and translates into 17.
+- **Automatic translator.** Recognizes the language of the lyrics and turns them into yours, on your phone: it understands more than 50 languages and translates into 17.
 - **Automix.** Joins songs like a DJ: matches the tempo, lands on the beat and uses 18 different transitions.
 - **Karaoke.** Turn down or remove vocals, drums, bass or the rest, each on its own.
 - **Canvas.** Looping background videos, from the internet or your own.
@@ -30,11 +30,11 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.0
+## New in 5.1
 
-- With your phone or tablet on its side, opening Rocío with a paused song now shows its name, its artist and the play button.
-- The background canvas gets the next frame ready before it's needed, so the video doesn't fall behind.
-- Syncing your devices takes less work and lets the screen go first.
+- The lyrics translator recognizes more than 50 languages on its own and downloads the one it needs from Mozilla. If Mozilla adds another one, it downloads that too.
+- The last line is no longer cut off or left with letters halfway, and no dots appear at the end with nothing after them.
+- If a song's lyrics are missing the ending, Rocío looks for complete ones and swaps them in by itself.
 
 <!-- /nuevo -->
 
@@ -65,7 +65,7 @@ Searches can be turned off in Settings.
 
 - Several ideas come from [Mochy Music](https://github.com/realidkroo/Mochy-Music) and [BitChord](https://github.com/TeamBitChord/BitChord). Rocío is written from scratch, without their code.
 - Karaoke splitter: SCNet, with ONNX Runtime (MIT licenses).
-- Translator: Bergamot and Mozilla models (MPL 2.0).
+- Translator: Bergamot and Mozilla models (MPL 2.0). Language recognition: ELD (Apache 2.0).
 - Japanese dictionary: IPADIC, from the Nara Institute of Science and Technology.
 - Lyrics alignment: network trained with JamendoLyrics.
 - Typefaces: Familjen Grotesk, Nunito, Newsreader, Unbounded, Oswald, Caveat and JetBrains Mono (SIL Open Font License).

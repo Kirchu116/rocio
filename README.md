@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.0.apk">Descargar Rocío 5.0 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.1.apk">Descargar Rocío 5.1 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -20,7 +20,7 @@
 - **Tu música, sin streaming.** Toca los archivos guardados en tu equipo, con motor de FLAC propio, sin cortes entre canciones y con salida en bits intactos por USB.
 - **Cristal líquido de verdad.** El vidrio dobla la luz de lo que pasa detrás, también con video.
 - **Letras sincronizadas.** Las busca y las guarda. Se pintan palabra por palabra, con 24 maneras de moverse.
-- **Traductor automático.** Reconoce el idioma de la letra y la pasa al tuyo dentro del teléfono: entiende 11 idiomas y traduce a 17.
+- **Traductor automático.** Reconoce el idioma de la letra y la pasa al tuyo dentro del teléfono: entiende más de 50 idiomas y traduce a 17.
 - **Automix.** Une las canciones como un DJ: iguala el tempo, cae en el compás y usa 18 transiciones distintas.
 - **Karaoke.** Baja o quita la voz, la batería, el bajo o lo demás, cada uno por separado.
 - **Canvas.** Videos en bucle de fondo, de internet o uno tuyo.
@@ -30,11 +30,11 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.0
+## Lo nuevo de la 5.1
 
-- Con el celular o la tablet acostados, al abrir Rocío con una canción en pausa ya se ven su nombre, su artista y el botón de reproducir.
-- El canvas de fondo tiene listo el cuadro que sigue antes de que haga falta, para que el video no se atrase.
-- Sincronizar tus equipos pide menos trabajo y le cede el paso a la pantalla.
+- El traductor de letras reconoce solo más de 50 idiomas y baja de Mozilla el que haga falta. Si Mozilla agrega otro, también lo baja.
+- El último verso ya no se queda cortado ni con letras a medio camino, y al final no salen puntos sin nada después.
+- Si a la letra de una canción le falta el final, Rocío busca una completa y la cambia sola.
 
 <!-- /nuevo -->
 
@@ -82,7 +82,7 @@ Toca cada parte para abrirla.
 - Palabra por palabra cuando existe, con duetos y coros.
 - 24 movimientos: barrido, letra por letra, ola, marea, rebote, neón, máquina de escribir y más.
 - Si una letra viene corrida, Rocío escucha la canción y la acomoda. También puedes moverla con un toque o marcar tú cada verso.
-- Traductor automático: reconoce letras en español, inglés, portugués, francés, italiano, alemán, japonés, coreano, chino, ruso y árabe. La primera vez baja el paquete de ese idioma (de 20 a 37 MB) y lo guarda; las siguientes canciones se traducen solas y sin internet.
+- Traductor automático: reconoce letras en más de 50 idiomas, del español, el inglés y el japonés al sueco, el griego, el hindi o el tailandés. La primera vez baja de Mozilla el paquete de ese idioma (hasta unos 37 MB) y lo guarda; las siguientes canciones se traducen solas y sin internet. Si Mozilla agrega un idioma, Rocío también lo baja.
 - Se traduce al idioma de la app o al que elijas de 17: los seis de la app, más neerlandés, polaco, rumano, turco, indonesio, vietnamita, ruso, ucraniano, japonés, coreano y chino.
 - Pronunciación del japonés debajo de cada verso.
 - Compartir letra como imagen o como video con la música. Eliges párrafos o versos sueltos, el estilo, el fondo y la forma, y los videos largos se parten para los estados de WhatsApp.
@@ -199,7 +199,7 @@ Las búsquedas se apagan en Ajustes.
 
 - Varias ideas vienen de [Mochy Music](https://github.com/realidkroo/Mochy-Music) y [BitChord](https://github.com/TeamBitChord/BitChord). Rocío está escrita desde cero, sin su código.
 - Separador del karaoke: SCNet, con ONNX Runtime (licencias MIT).
-- Traductor: Bergamot y modelos de Mozilla (MPL 2.0).
+- Traductor: Bergamot y modelos de Mozilla (MPL 2.0). El idioma lo reconoce ELD (Apache 2.0).
 - Diccionario del japonés: IPADIC, del Nara Institute of Science and Technology.
 - Acomodo de letras: red entrenada con JamendoLyrics.
 - Tipografías: Familjen Grotesk, Nunito, Newsreader, Unbounded, Oswald, Caveat y JetBrains Mono (SIL Open Font License).
