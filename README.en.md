@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.1.apk">Download Rocío 5.1 (APK, 10 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.2.apk">Download Rocío 5.2 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -21,7 +21,7 @@
 - **Real liquid glass.** The glass bends the light of whatever is behind it, video included.
 - **Synced lyrics.** It finds and saves them. They light up word by word, with 24 ways of moving.
 - **Automatic translator.** Recognizes the language of the lyrics and turns them into yours, on your phone: it understands more than 50 languages and translates into 17.
-- **Automix.** Joins songs like a DJ: matches the tempo, lands on the beat and uses 18 different transitions.
+- **Automix.** Joins songs like a DJ: matches the tempo, lands on the beat and uses 18 different transitions. It rehearses each mix silently so it never sounds empty, and learns which ones you like.
 - **Karaoke.** Turn down or remove vocals, drums, bass or the rest, each on its own.
 - **Canvas.** Looping background videos, from the internet or your own.
 - **Made your way.** 15 progress bars, 6 home styles, 12 opening animations, glass materials, typefaces, colors and gestures.
@@ -30,11 +30,12 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.1
+## New in 5.2
 
-- The lyrics translator recognizes more than 50 languages on its own and downloads the one it needs from Mozilla. If Mozilla adds another one, it downloads that too.
-- The last line is no longer cut off or left with letters halfway, and no dots appear at the end with nothing after them.
-- If a song's lyrics are missing the ending, Rocío looks for complete ones and swaps them in by itself.
+- Automix rehearses every mix silently before it plays: if it was going to sound empty, it looks for another entry point or another way across.
+- The drum roll and the bridge no longer lose power before the switch, and the bridge is shorter.
+- No volume jumps: each song comes in as loud as the one that was playing.
+- Two new buttons in Automix: “Another mix” to change it before it plays and “I liked it” so Rocío learns your taste.
 
 <!-- /nuevo -->
 

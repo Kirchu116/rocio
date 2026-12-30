@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.1.apk">Descargar Rocío 5.1 (APK, 10 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.2.apk">Descargar Rocío 5.2 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -21,7 +21,7 @@
 - **Cristal líquido de verdad.** El vidrio dobla la luz de lo que pasa detrás, también con video.
 - **Letras sincronizadas.** Las busca y las guarda. Se pintan palabra por palabra, con 24 maneras de moverse.
 - **Traductor automático.** Reconoce el idioma de la letra y la pasa al tuyo dentro del teléfono: entiende más de 50 idiomas y traduce a 17.
-- **Automix.** Une las canciones como un DJ: iguala el tempo, cae en el compás y usa 18 transiciones distintas.
+- **Automix.** Une las canciones como un DJ: iguala el tempo, cae en el compás y usa 18 transiciones distintas. Ensaya cada una en silencio para que no quede vacía, y aprende cuáles te gustan.
 - **Karaoke.** Baja o quita la voz, la batería, el bajo o lo demás, cada uno por separado.
 - **Canvas.** Videos en bucle de fondo, de internet o uno tuyo.
 - **Hecha a tu gusto.** 15 barras de avance, 6 estilos de inicio, 12 entradas, materiales de vidrio, letras, colores y gestos.
@@ -30,11 +30,12 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.1
+## Lo nuevo de la 5.2
 
-- El traductor de letras reconoce solo más de 50 idiomas y baja de Mozilla el que haga falta. Si Mozilla agrega otro, también lo baja.
-- El último verso ya no se queda cortado ni con letras a medio camino, y al final no salen puntos sin nada después.
-- Si a la letra de una canción le falta el final, Rocío busca una completa y la cambia sola.
+- Automix ensaya cada mezcla en silencio antes de que suene: si se iba a quedar vacía, busca otra entrada u otra forma de pasar.
+- El redoble y el puente ya no pierden fuerza antes del cambio, y el puente es más corto.
+- Sin saltos de volumen: cada canción entra tan fuerte como la que estaba sonando.
+- Dos botones nuevos en Automix: «Otra mezcla» para cambiarla antes de que suene y «Me gustó» para que Rocío aprenda tu gusto.
 
 <!-- /nuevo -->
 
@@ -72,6 +73,9 @@ Toca cada parte para abrirla.
 - 18 transiciones: cambio de bajo, corte al compás, eco, filtro, cruce suave, barrido, entrada fuerte, cambio rápido, eco a compás, relevo con filtro, redoble, rebobinado, freno de vinilo, cortes de fader, subida y golpe, voz sobre el ritmo, estela y puente de tempo.
 - Estilos DJ, Discreto y Siempre suave.
 - La mezcla que sigue se puede ver antes de que suene, con las ondas de las dos canciones.
+- Ensaya cada mezcla en silencio antes de que suene, y si se iba a quedar vacía busca otra.
+- Sin saltos de volumen de una canción a otra.
+- «Otra mezcla» para cambiarla antes de que suene y «Me gustó» para que aprenda tu gusto.
 
 </details>
 
