@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.5.apk">Download Rocío 5.5 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.6.apk">Download Rocío 5.6 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -31,12 +31,11 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.5
+## New in 5.6
 
-- The translator no longer skips the Korean, Japanese or Chinese part when the same line also has English.
-- It understands Korean song slang and sung English better, and uses the informal “tú” in Spanish.
-- The translations you already had are redone on their own the next time the song plays.
-- Link devices now copies songs: it matches your phone and tablet over your Wi‑Fi, and keeps them matched if you like. Both need this version.
+- Pull down in the Library, or inside a playlist or folder, to look for new music on your phone: a drop stretches, lets go and tells you what it found.
+- Audio quality in every song’s info: how good it is, how high the sound reaches, loudness, peak, and how much it changes between quiet and loud.
+- Tells you when a FLAC really came from an MP3, or claims more bits than it uses.
 
 <!-- /nuevo -->
 

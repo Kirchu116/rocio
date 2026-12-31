@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.5.apk">Descargar Rocío 5.5 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.6.apk">Descargar Rocío 5.6 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -31,12 +31,11 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.5
+## Lo nuevo de la 5.6
 
-- El traductor ya no se salta lo que viene en coreano, japonés o chino cuando el mismo verso trae inglés.
-- Entiende mejor la jerga de las canciones coreanas y el inglés cantado, y al español le habla de tú.
-- Las traducciones que ya tenías se rehacen solas la próxima vez que suene la canción.
-- Vincular equipos ahora pasa canciones: iguala el celular y la tablet por tu Wi‑Fi, y si quieres los mantiene iguales. Los dos necesitan esta versión.
+- Desliza hacia abajo en la Biblioteca, o dentro de una lista o una carpeta, para buscar la música nueva de tu teléfono: una gota se estira, se suelta y te dice qué encontró.
+- Calidad de audio en la información de cada canción: qué tan buena es, hasta dónde llega el sonido, volumen, punto más alto y qué tanto cambia entre lo suave y lo fuerte.
+- Avisa si un FLAC en realidad venía de un MP3, o si dice más bits de los que usa.
 
 <!-- /nuevo -->
 
@@ -151,7 +150,9 @@ Toca cada parte para abrirla.
 - Cambia la carátula de cualquier canción; esa se queda dentro de Rocío.
 - Encuentra canciones repetidas y propone la copia de mejor calidad.
 - Puede eliminar canciones del teléfono, siempre con tu confirmación.
-- Información de cada canción: artistas, lanzamiento, género, calidad del archivo y veces que la has escuchado.
+- Información de cada canción: artistas, lanzamiento, género y veces que la has escuchado.
+- Calidad de audio medida en tu teléfono: formato, frecuencia, bits, hasta dónde llega el sonido, volumen y rango. Avisa si un FLAC venía de un MP3.
+- Desliza hacia abajo para buscar música nueva, también dentro de una lista o una carpeta.
 
 </details>
 
