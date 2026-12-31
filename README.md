@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.3.apk">Descargar Rocío 5.3 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.4.apk">Descargar Rocío 5.4 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -22,6 +22,7 @@
 - **Letras sincronizadas.** Las busca y las guarda. Se pintan palabra por palabra, con 24 maneras de moverse.
 - **Traductor automático.** Reconoce el idioma de la letra y la pasa al tuyo dentro del teléfono: entiende más de 50 idiomas y traduce a 17.
 - **Automix.** Une las canciones como un DJ: iguala el tempo, cae en el compás y usa 18 transiciones distintas. Ensaya cada una en silencio para que no quede vacía, y aprende cuáles te gustan.
+- **Buscar por la letra.** Escribe un pedazo de una canción y Rocío la encuentra en las letras guardadas, y la toca desde ese verso.
 - **Karaoke.** Baja o quita la voz, la batería, el bajo o lo demás, cada uno por separado, y sube o baja el tono para que quede en tu voz.
 - **Canvas.** Videos en bucle de fondo, de internet o uno tuyo.
 - **Hecha a tu gusto.** 15 barras de avance, 6 estilos de inicio, 12 entradas, materiales de vidrio, letras, colores y gestos.
@@ -30,11 +31,13 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.3
+## Lo nuevo de la 5.4
 
-- Karaoke en tu tono: sube o baja la canción por semitonos sin cambiar su velocidad. Cada canción recuerda el suyo.
-- En la letra, un verso que se sigue cantando ya no se va: se queda a la vista hasta que acaba, junto con el que empieza.
-- La traducción avanza a la par de lo que se canta, y los versos ya no pasan por detrás de los botones.
+- Busca una canción por un pedazo de su letra y tócala desde ese verso. Tus búsquedas recientes quedan a la mano.
+- Ajustes tiene buscador: escribe lo que quieres cambiar y te lleva justo ahí.
+- De la barra de abajo sale una gota de cristal que sigue tu dedo, y las listas se desvanecen al pasar por detrás.
+- Los versos encimados también se ven en el karaoke acostado y en el renglón bajo la carátula.
+- Vincular equipos ahora pasa el tono de cada canción y las mezclas que te gustaron. Los dos necesitan esta versión.
 
 <!-- /nuevo -->
 
@@ -135,7 +138,7 @@ Toca cada parte para abrirla.
 - Reproductores horizontales: Clásico, Todo a la vista, Karaoke, Tornamesa, Cartel y A la orilla.
 - Inicios horizontales: Clásico, Gotas, Mural y Dos en uno.
 - Se eligen aparte para celular y para tablet, y funcionan con pantalla dividida.
-- **Vincular equipos:** tu celular y tu tablet comparten Me gusta, listas, escuchas, letras y correcciones por el Wi‑Fi de tu casa. Sin cuentas ni servidores, y cifrado. No pasa los archivos de música.
+- **Vincular equipos:** tu celular y tu tablet comparten Me gusta, listas, escuchas, letras, correcciones, tonos del karaoke y mezclas que te gustaron por el Wi‑Fi de tu casa. Sin cuentas ni servidores, y cifrado. No pasa los archivos de música.
 
 </details>
 

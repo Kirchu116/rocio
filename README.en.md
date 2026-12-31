@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.3.apk">Download Rocío 5.3 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.4.apk">Download Rocío 5.4 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -22,6 +22,7 @@
 - **Synced lyrics.** It finds and saves them. They light up word by word, with 24 ways of moving.
 - **Automatic translator.** Recognizes the language of the lyrics and turns them into yours, on your phone: it understands more than 50 languages and translates into 17.
 - **Automix.** Joins songs like a DJ: matches the tempo, lands on the beat and uses 18 different transitions. It rehearses each mix silently so it never sounds empty, and learns which ones you like.
+- **Search by lyrics.** Type a bit of a song and Rocío finds it in your saved lyrics, and plays it from that line.
 - **Karaoke.** Turn down or remove vocals, drums, bass or the rest, each on its own, and raise or lower the key to fit your voice.
 - **Canvas.** Looping background videos, from the internet or your own.
 - **Made your way.** 15 progress bars, 6 home styles, 12 opening animations, glass materials, typefaces, colors and gestures.
@@ -30,11 +31,13 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.3
+## New in 5.4
 
-- Karaoke in your key: raise or lower the song by semitones without changing its speed. Each song remembers its own.
-- In the lyrics, a line that is still being sung no longer slips away: it stays in view until it ends, together with the one starting.
-- The translation moves in step with the singing, and lines no longer pass behind the buttons.
+- Find a song by a bit of its lyrics and play it from that line. Your recent searches stay at hand.
+- Settings now has a search: type what you want to change and it takes you right there.
+- A glass drop rises from the bottom bar and follows your finger, and lists fade out as they pass behind it.
+- Overlapping lines also show in landscape karaoke and in the line under the cover.
+- Linked devices now share each song's key and the mixes you liked. Both need this version.
 
 <!-- /nuevo -->
 
