@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.4.apk">Descargar Rocío 5.4 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.5.apk">Descargar Rocío 5.5 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -26,18 +26,17 @@
 - **Karaoke.** Baja o quita la voz, la batería, el bajo o lo demás, cada uno por separado, y sube o baja el tono para que quede en tu voz.
 - **Canvas.** Videos en bucle de fondo, de internet o uno tuyo.
 - **Hecha a tu gusto.** 15 barras de avance, 6 estilos de inicio, 12 entradas, materiales de vidrio, letras, colores y gestos.
-- **Celular y tablet.** Diseños propios para vertical y horizontal, y vinculación entre tus equipos por Wi‑Fi.
+- **Celular y tablet.** Diseños propios para vertical y horizontal, y vinculación entre tus equipos por Wi‑Fi, que también pasa las canciones que falten.
 - **En seis idiomas.** Español, inglés, portugués, francés, italiano y alemán.
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.4
+## Lo nuevo de la 5.5
 
-- Busca una canción por un pedazo de su letra y tócala desde ese verso. Tus búsquedas recientes quedan a la mano.
-- Ajustes tiene buscador: escribe lo que quieres cambiar y te lleva justo ahí.
-- De la barra de abajo sale una gota de cristal que sigue tu dedo, y las listas se desvanecen al pasar por detrás.
-- Los versos encimados también se ven en el karaoke acostado y en el renglón bajo la carátula.
-- Vincular equipos ahora pasa el tono de cada canción y las mezclas que te gustaron. Los dos necesitan esta versión.
+- El traductor ya no se salta lo que viene en coreano, japonés o chino cuando el mismo verso trae inglés.
+- Entiende mejor la jerga de las canciones coreanas y el inglés cantado, y al español le habla de tú.
+- Las traducciones que ya tenías se rehacen solas la próxima vez que suene la canción.
+- Vincular equipos ahora pasa canciones: iguala el celular y la tablet por tu Wi‑Fi, y si quieres los mantiene iguales. Los dos necesitan esta versión.
 
 <!-- /nuevo -->
 

@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.4.apk">Download Rocío 5.4 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.5.apk">Download Rocío 5.5 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -26,18 +26,17 @@
 - **Karaoke.** Turn down or remove vocals, drums, bass or the rest, each on its own, and raise or lower the key to fit your voice.
 - **Canvas.** Looping background videos, from the internet or your own.
 - **Made your way.** 15 progress bars, 6 home styles, 12 opening animations, glass materials, typefaces, colors and gestures.
-- **Phone and tablet.** Its own designs for portrait and landscape, and your devices linked over Wi‑Fi.
+- **Phone and tablet.** Its own designs for portrait and landscape, and your devices linked over Wi‑Fi, which also copies the songs each one is missing.
 - **In six languages.** English, Spanish, Portuguese, French, Italian and German.
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.4
+## New in 5.5
 
-- Find a song by a bit of its lyrics and play it from that line. Your recent searches stay at hand.
-- Settings now has a search: type what you want to change and it takes you right there.
-- A glass drop rises from the bottom bar and follows your finger, and lists fade out as they pass behind it.
-- Overlapping lines also show in landscape karaoke and in the line under the cover.
-- Linked devices now share each song's key and the mixes you liked. Both need this version.
+- The translator no longer skips the Korean, Japanese or Chinese part when the same line also has English.
+- It understands Korean song slang and sung English better, and uses the informal “tú” in Spanish.
+- The translations you already had are redone on their own the next time the song plays.
+- Link devices now copies songs: it matches your phone and tablet over your Wi‑Fi, and keeps them matched if you like. Both need this version.
 
 <!-- /nuevo -->
 
