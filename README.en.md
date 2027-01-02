@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.6.apk">Download Rocío 5.6 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.7.apk">Download Rocío 5.7 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -31,11 +31,11 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.6
+## New in 5.7
 
-- Pull down in the Library, or inside a playlist or folder, to look for new music on your phone: a drop stretches, lets go and tells you what it found.
-- Audio quality in every song’s info: how good it is, how high the sound reaches, loudness, peak, and how much it changes between quiet and loud.
-- Tells you when a FLAC really came from an MP3, or claims more bits than it uses.
+- Duplicate songs now compares how they sound, not just the name. It finds the ones with another title and doesn’t mix up different versions.
+- You can play each copy at the same second and choose which one stays: best quality, most played, newest or smallest.
+- When you clean up, the one that stays takes the others’ place in Liked, in your playlists and in your play counts. Before, that was lost.
 
 <!-- /nuevo -->
 

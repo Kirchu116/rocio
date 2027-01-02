@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.6.apk">Descargar Rocío 5.6 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.7.apk">Descargar Rocío 5.7 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -31,11 +31,11 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.6
+## Lo nuevo de la 5.7
 
-- Desliza hacia abajo en la Biblioteca, o dentro de una lista o una carpeta, para buscar la música nueva de tu teléfono: una gota se estira, se suelta y te dice qué encontró.
-- Calidad de audio en la información de cada canción: qué tan buena es, hasta dónde llega el sonido, volumen, punto más alto y qué tanto cambia entre lo suave y lo fuerte.
-- Avisa si un FLAC en realidad venía de un MP3, o si dice más bits de los que usa.
+- Canciones repetidas ahora compara cómo suenan, no solo el nombre. Halla las que tienen otro título y no confunde una versión con otra.
+- Puedes oír cada copia en el mismo segundo y escoger cuál se queda: la de mejor calidad, la que más oyes, la más nueva o la que pesa menos.
+- Al limpiar, la que se queda toma el lugar de las otras en Me gusta, en tus listas y en tus veces escuchadas. Antes se perdían.
 
 <!-- /nuevo -->
 
@@ -148,7 +148,7 @@ Toca cada parte para abrirla.
 - Oculta los audios de WhatsApp, de otras apps y los muy cortos.
 - Corrige título, artista, álbum y año, y guárdalos también en el archivo (MP3, FLAC, OPUS, OGG y M4A): se quedan aunque quites la app. La música no cambia, y se puede volver a los datos originales.
 - Cambia la carátula de cualquier canción; esa se queda dentro de Rocío.
-- Encuentra canciones repetidas y propone la copia de mejor calidad.
+- Encuentra canciones repetidas por nombre y también por cómo suenan, aunque tengan otro título. Puedes oír cada copia y escoger cuál se queda; la que queda toma el lugar de las otras en Me gusta y en tus listas.
 - Puede eliminar canciones del teléfono, siempre con tu confirmación.
 - Información de cada canción: artistas, lanzamiento, género y veces que la has escuchado.
 - Calidad de audio medida en tu teléfono: formato, frecuencia, bits, hasta dónde llega el sonido, volumen y rango. Avisa si un FLAC venía de un MP3.
