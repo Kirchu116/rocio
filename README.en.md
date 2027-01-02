@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.7.apk">Download Rocío 5.7 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.8.apk">Download Rocío 5.8 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -25,17 +25,18 @@
 - **Search by lyrics.** Type a bit of a song and Rocío finds it in your saved lyrics, and plays it from that line.
 - **Karaoke.** Turn down or remove vocals, drums, bass or the rest, each on its own, and raise or lower the key to fit your voice.
 - **Canvas.** Looping background videos, from the internet or your own.
+- **Lock screen.** Rocío can appear when the screen turns on, with a big clock and your own glass, lyrics and canvas.
 - **Made your way.** 15 progress bars, 6 home styles, 12 opening animations, glass materials, typefaces, colors and gestures.
 - **Phone and tablet.** Its own designs for portrait and landscape, and your devices linked over Wi‑Fi, which also copies the songs each one is missing.
 - **In six languages.** English, Spanish, Portuguese, French, Italian and German.
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.7
+## New in 5.8
 
-- Duplicate songs now compares how they sound, not just the name. It finds the ones with another title and doesn’t mix up different versions.
-- You can play each copy at the same second and choose which one stays: best quality, most played, newest or smallest.
-- When you clean up, the one that stays takes the others’ place in Liked, in your playlists and in your play counts. Before, that was lost.
+- Settings as a mosaic: nine sections, each with a drawing that shows how you have it. Search is separate and takes you right to the setting.
+- Crystal lock screen: shows when the screen turns on with music and uses your material, lyrics and canvas. Turn it on in Settings, Appearance.
+- You can hide the time, network, battery and alerts at the top, only in the player or always. It’s in Settings, Phone, Screen and smoothness.
 
 <!-- /nuevo -->
 

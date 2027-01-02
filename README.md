@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.7.apk">Descargar Rocío 5.7 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.8.apk">Descargar Rocío 5.8 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -25,17 +25,18 @@
 - **Buscar por la letra.** Escribe un pedazo de una canción y Rocío la encuentra en las letras guardadas, y la toca desde ese verso.
 - **Karaoke.** Baja o quita la voz, la batería, el bajo o lo demás, cada uno por separado, y sube o baja el tono para que quede en tu voz.
 - **Canvas.** Videos en bucle de fondo, de internet o uno tuyo.
+- **Pantalla de bloqueo.** Rocío puede salir al encender la pantalla, con la hora grande, tu vidrio, tu letra y tu canvas.
 - **Hecha a tu gusto.** 15 barras de avance, 6 estilos de inicio, 12 entradas, materiales de vidrio, letras, colores y gestos.
 - **Celular y tablet.** Diseños propios para vertical y horizontal, y vinculación entre tus equipos por Wi‑Fi, que también pasa las canciones que falten.
 - **En seis idiomas.** Español, inglés, portugués, francés, italiano y alemán.
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.7
+## Lo nuevo de la 5.8
 
-- Canciones repetidas ahora compara cómo suenan, no solo el nombre. Halla las que tienen otro título y no confunde una versión con otra.
-- Puedes oír cada copia en el mismo segundo y escoger cuál se queda: la de mejor calidad, la que más oyes, la más nueva o la que pesa menos.
-- Al limpiar, la que se queda toma el lugar de las otras en Me gusta, en tus listas y en tus veces escuchadas. Antes se perdían.
+- Ajustes en mosaico: nueve apartados con su dibujo, que enseñan cómo lo tienes. La búsqueda va aparte y te lleva justo al ajuste.
+- Pantalla de bloqueo Cristal: sale al encender la pantalla con música y usa tu material, tu letra y tu canvas. Préndela en Ajustes, Apariencia.
+- Puedes ocultar la hora, la red, la batería y los avisos de arriba, solo en el reproductor o siempre. Está en Ajustes, Teléfono, Pantalla y fluidez.
 
 <!-- /nuevo -->
 
@@ -120,6 +121,9 @@ Toca cada parte para abrirla.
 - 15 barras de avance: Línea, Gruesa, Ola, Onda de color, Cápsula de luz, Onda real, Silueta, Puntos, Bloques, Cuerda, Rocío, Pulso, Cometa, Regla y Aro.
 - 6 estilos de inicio: Todo junto, Atajos, Destacados, Rápido, Mezclas y Ambiente. Cada sección se mueve, se apaga o cambia de tamaño.
 - 12 animaciones de entrada con el logo.
+- Pantalla de bloqueo Cristal, con el mismo material, letra, barra y canvas que tengas en el reproductor. Viene apagada.
+- Se pueden ocultar la hora, la red, la batería y los avisos de arriba, en el reproductor o siempre.
+- Ajustes en nueve apartados con su dibujo, y un buscador aparte.
 - 10 combinaciones listas, y puedes guardar y compartir las tuyas.
 - La app sigue el idioma de tu teléfono, o eliges uno de los seis.
 - 8 tipos de letra, tema, colores, redondez y rapidez de las animaciones.
@@ -136,7 +140,7 @@ Toca cada parte para abrirla.
 - Reproductores horizontales: Clásico, Todo a la vista, Karaoke, Tornamesa, Cartel y A la orilla.
 - Inicios horizontales: Clásico, Gotas, Mural y Dos en uno.
 - Se eligen aparte para celular y para tablet, y funcionan con pantalla dividida.
-- **Vincular equipos:** tu celular y tu tablet comparten Me gusta, listas, escuchas, letras, correcciones, tonos del karaoke y mezclas que te gustaron por el Wi‑Fi de tu casa. Sin cuentas ni servidores, y cifrado. No pasa los archivos de música.
+- **Vincular equipos:** tu celular y tu tablet comparten Me gusta, listas, escuchas, letras, correcciones, tonos del karaoke y mezclas que te gustaron por el Wi‑Fi de tu casa. Sin cuentas ni servidores, y cifrado. También puede pasar las canciones que le falten a cada uno.
 
 </details>
 
@@ -197,6 +201,7 @@ Las búsquedas se apagan en Ajustes.
 - **Música y audio:** para encontrar tus canciones.
 - **Notificaciones:** para los controles mientras suena.
 - **Instalar apps:** solo cuando aceptas la primera actualización desde la app.
+- **Mostrarse sobre otras apps (opcional):** solo si prendes la pantalla de bloqueo, para que salga aunque estés en otra app.
 - **Administrar multimedia (opcional):** para que Android no pregunte cada vez que eliminas una canción.
 
 </details>
