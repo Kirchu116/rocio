@@ -1,13 +1,13 @@
 {
- "v": "5.8",
+ "v": "5.9",
  "t": 11134141,
- "h": "63e9571e1bbfb31c1ffb1f7abf5c5056887091250e453035ac6b5990ec320f43",
- "notas": "- Ajustes en mosaico: nueve apartados con su dibujo, que enseñan cómo lo tienes. La búsqueda va aparte y te lleva justo al ajuste.\n- Pantalla de bloqueo Cristal: sale al encender la pantalla con música y usa tu material, tu letra y tu canvas. Préndela en Ajustes, Apariencia.\n- Puedes ocultar la hora, la red, la batería y los avisos de arriba, solo en el reproductor o siempre. Está en Ajustes, Teléfono, Pantalla y fluidez.",
+ "h": "4204c9b911923e962e861f298c8d2cc76738dec812498cdf083f3535c7870247",
+ "notas": "- Carátula, Letra e Información ahora van a los lados de la cámara. Si ocultas la hora, la red y la batería, suben hasta arriba y la letra y la portada tienen más espacio.",
  "idiomas": {
-  "de": "- Einstellungen als Mosaik: neun Bereiche, jeder mit einer Zeichnung, die zeigt, wie es eingestellt ist. Die Suche ist getrennt und führt direkt zur Einstellung.\n- Sperrbildschirm „Kristall“: erscheint beim Einschalten mit Musik und nutzt dein Material, deinen Songtext und dein Canvas. Einschalten unter Einstellungen, Aussehen.\n- Du kannst Uhrzeit, Netz, Akku und Hinweise oben ausblenden, nur im Player oder immer. Zu finden unter Einstellungen, Handy, Bildschirm und Flüssigkeit.",
-  "en": "- Settings as a mosaic: nine sections, each with a drawing that shows how you have it. Search is separate and takes you right to the setting.\n- Crystal lock screen: shows when the screen turns on with music and uses your material, lyrics and canvas. Turn it on in Settings, Appearance.\n- You can hide the time, network, battery and alerts at the top, only in the player or always. It’s in Settings, Phone, Screen and smoothness.",
-  "fr": "- Réglages en mosaïque : neuf rubriques, chacune avec un dessin qui montre ta configuration. La recherche est à part et t’amène au bon réglage.\n- Écran verrouillé Cristal : il apparaît quand l’écran s’allume avec de la musique et reprend ta matière, tes paroles et ton canvas. Active-le dans Réglages, Apparence.\n- Tu peux masquer l’heure, le réseau, la batterie et les alertes du haut, seulement dans le lecteur ou toujours. C’est dans Réglages, Téléphone, Écran et fluidité.",
-  "it": "- Impostazioni a mosaico: nove sezioni con il loro disegno, che mostra come le hai. La ricerca è a parte e ti porta all’impostazione giusta.\n- Schermata di blocco Cristallo: appare quando si accende lo schermo con la musica e usa il tuo materiale, il testo e il canvas. Attivala in Impostazioni, Aspetto.\n- Puoi nascondere ora, rete, batteria e avvisi in alto, solo nel player o sempre. È in Impostazioni, Telefono, Schermo e fluidità.",
-  "pt": "- Ajustes em mosaico: nove seções com seu desenho, que mostram como está. A busca fica à parte e leva direto ao ajuste.\n- Tela de bloqueio Cristal: aparece ao ligar a tela com música e usa seu material, sua letra e seu canvas. Ative em Ajustes, Aparência.\n- Você pode ocultar a hora, a rede, a bateria e os avisos de cima, só no player ou sempre. Está em Ajustes, Telefone, Tela e fluidez."
+  "de": "- Cover, Songtext und Infos sitzen jetzt links und rechts der Kamera. Blendest du Uhrzeit, Netz und Akku aus, rücken sie ganz nach oben, und Songtext und Cover haben mehr Platz.",
+  "en": "- Cover, Lyrics and Info now sit on either side of the camera. If you hide the time, network and battery, they move all the way up and the lyrics and cover get more room.",
+  "fr": "- Pochette, Paroles et Infos sont maintenant de chaque côté de la caméra. Si tu masques l’heure, le réseau et la batterie, ils montent tout en haut et les paroles et la pochette ont plus de place.",
+  "it": "- Copertina, Testo e Informazioni ora stanno ai lati della fotocamera. Se nascondi ora, rete e batteria, salgono fino in cima e testo e copertina hanno più spazio.",
+  "pt": "- Capa, Letra e Informações agora ficam dos lados da câmera. Se você ocultar a hora, a rede e a bateria, elas sobem até o topo e a letra e a capa ganham mais espaço."
  }
 }

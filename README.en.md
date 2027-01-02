@@ -4,7 +4,7 @@
 
 <p align="center">A player for the music already on your Android phone or tablet.<br>MP3, OPUS, FLAC and more, with liquid glass, lyrics that light up as they are sung, and lots of customization.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.8.apk">Download Rocío 5.8 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.9.apk">Download Rocío 5.9 (APK, 11 MB)</a></b><br>Android 8 or later, 64-bit processor (arm64). Free, no ads.</p>
 
 <p align="center"><a href="README.md">Español</a> · English</p>
 
@@ -32,11 +32,9 @@
 - **Updates itself.** New versions arrive inside the app; you just tap Install.
 
 <!-- nuevo -->
-## New in 5.8
+## New in 5.9
 
-- Settings as a mosaic: nine sections, each with a drawing that shows how you have it. Search is separate and takes you right to the setting.
-- Crystal lock screen: shows when the screen turns on with music and uses your material, lyrics and canvas. Turn it on in Settings, Appearance.
-- You can hide the time, network, battery and alerts at the top, only in the player or always. It’s in Settings, Phone, Screen and smoothness.
+- Cover, Lyrics and Info now sit on either side of the camera. If you hide the time, network and battery, they move all the way up and the lyrics and cover get more room.
 
 <!-- /nuevo -->
 

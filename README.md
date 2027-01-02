@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.8.apk">Descargar Rocío 5.8 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.9.apk">Descargar Rocío 5.9 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -32,11 +32,9 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.8
+## Lo nuevo de la 5.9
 
-- Ajustes en mosaico: nueve apartados con su dibujo, que enseñan cómo lo tienes. La búsqueda va aparte y te lleva justo al ajuste.
-- Pantalla de bloqueo Cristal: sale al encender la pantalla con música y usa tu material, tu letra y tu canvas. Préndela en Ajustes, Apariencia.
-- Puedes ocultar la hora, la red, la batería y los avisos de arriba, solo en el reproductor o siempre. Está en Ajustes, Teléfono, Pantalla y fluidez.
+- Carátula, Letra e Información ahora van a los lados de la cámara. Si ocultas la hora, la red y la batería, suben hasta arriba y la letra y la portada tienen más espacio.
 
 <!-- /nuevo -->
 
@@ -123,6 +121,7 @@ Toca cada parte para abrirla.
 - 12 animaciones de entrada con el logo.
 - Pantalla de bloqueo Cristal, con el mismo material, letra, barra y canvas que tengas en el reproductor. Viene apagada.
 - Se pueden ocultar la hora, la red, la batería y los avisos de arriba, en el reproductor o siempre.
+- Carátula, letra e información a los lados de la cámara, para que la letra y la portada tengan más espacio. También pueden ir al centro.
 - Ajustes en nueve apartados con su dibujo, y un buscador aparte.
 - 10 combinaciones listas, y puedes guardar y compartir las tuyas.
 - La app sigue el idioma de tu teléfono, o eliges uno de los seis.
