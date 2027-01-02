@@ -1,13 +1,13 @@
 {
- "v": "5.9",
- "t": 11134141,
- "h": "4204c9b911923e962e861f298c8d2cc76738dec812498cdf083f3535c7870247",
- "notas": "- Carátula, Letra e Información ahora van a los lados de la cámara. Si ocultas la hora, la red y la batería, suben hasta arriba y la letra y la portada tienen más espacio.",
+ "v": "6.0",
+ "t": 11142333,
+ "h": "4bde4c5a9d9563ed8220efc473f9ac5b098011013d9362a5434b141455b1899b",
+ "notas": "- Al compartir letra en video, la música ya no se corta cuando se queda sola: sigue completa entre versos y hasta el que viene, con sus tres puntos. Si la prefieres recortada, se escoge ahí mismo.\n- La letra que compartes avanza con el mismo movimiento que tengas en la app, o con el que escojas, y puede llevar la letra de la app o la del teléfono.",
  "idiomas": {
-  "de": "- Cover, Songtext und Infos sitzen jetzt links und rechts der Kamera. Blendest du Uhrzeit, Netz und Akku aus, rücken sie ganz nach oben, und Songtext und Cover haben mehr Platz.",
-  "en": "- Cover, Lyrics and Info now sit on either side of the camera. If you hide the time, network and battery, they move all the way up and the lyrics and cover get more room.",
-  "fr": "- Pochette, Paroles et Infos sont maintenant de chaque côté de la caméra. Si tu masques l’heure, le réseau et la batterie, ils montent tout en haut et les paroles et la pochette ont plus de place.",
-  "it": "- Copertina, Testo e Informazioni ora stanno ai lati della fotocamera. Se nascondi ora, rete e batteria, salgono fino in cima e testo e copertina hanno più spazio.",
-  "pt": "- Capa, Letra e Informações agora ficam dos lados da câmera. Se você ocultar a hora, a rede e a bateria, elas sobem até o topo e a letra e a capa ganham mais espaço."
+  "de": "- Beim Teilen von Songtexten als Video werden reine Musikstellen nicht mehr gekürzt: Sie laufen zwischen den Zeilen ganz durch, bis zur nächsten, mit den drei Punkten. Wenn du sie lieber gekürzt magst, stellst du es dort ein.\n- Geteilte Songtexte laufen mit derselben Animation wie in der App oder einer anderen deiner Wahl und können die Schrift der App oder die deines Handys nutzen.",
+  "en": "- When you share lyrics as a video, music-only parts are no longer cut: they play in full between lines and up to the next one, with the three dots. If you prefer them trimmed, you can choose it right there.\n- Shared lyrics move with the same animation you use in the app, or any other you pick, and can use the app’s font or your phone’s.",
+  "fr": "- Quand tu partages les paroles en vidéo, les passages sans voix ne sont plus coupés : ils restent entiers entre les vers et jusqu’au suivant, avec les trois points. Si tu les préfères raccourcis, tu le choisis au même endroit.\n- Les paroles partagées avancent avec la même animation que dans l’appli, ou celle que tu choisis, et peuvent utiliser la police de l’appli ou celle du téléphone.",
+  "it": "- Quando condividi il testo in video, le parti solo musicali non vengono più tagliate: restano intere tra i versi e fino al successivo, con i tre puntini. Se le preferisci ridotte, lo scegli lì.\n- Il testo che condividi avanza con la stessa animazione dell’app, o con quella che scegli, e può usare il carattere dell’app o quello del telefono.",
+  "pt": "- Ao compartilhar a letra em vídeo, a música não é mais cortada quando fica sozinha: segue completa entre versos e até o próximo, com os três pontos. Se preferir recortada, escolha ali mesmo.\n- A letra que você compartilha avança com o mesmo movimento do app, ou com o que você escolher, e pode usar a fonte do app ou a do telefone."
  }
 }

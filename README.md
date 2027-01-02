@@ -4,7 +4,7 @@
 
 <p align="center">Reproductor para la música que ya tienes en tu teléfono o tablet Android.<br>MP3, OPUS, FLAC y más, con cristal líquido, letras que se pintan al cantar y mucha personalización.</p>
 
-<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-5.9.apk">Descargar Rocío 5.9 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
+<p align="center"><b><a href="https://github.com/Kirchu116/rocio/raw/main/Rocio-6.0.apk">Descargar Rocío 6.0 (APK, 11 MB)</a></b><br>Android 8 o posterior, procesador de 64 bits (arm64). Gratis y sin anuncios.</p>
 
 <p align="center">Español · <a href="README.en.md">English</a></p>
 
@@ -32,9 +32,10 @@
 - **Se actualiza sola.** Las versiones nuevas llegan dentro de la app; tú solo tocas Instalar.
 
 <!-- nuevo -->
-## Lo nuevo de la 5.9
+## Lo nuevo de la 6.0
 
-- Carátula, Letra e Información ahora van a los lados de la cámara. Si ocultas la hora, la red y la batería, suben hasta arriba y la letra y la portada tienen más espacio.
+- Al compartir letra en video, la música ya no se corta cuando se queda sola: sigue completa entre versos y hasta el que viene, con sus tres puntos. Si la prefieres recortada, se escoge ahí mismo.
+- La letra que compartes avanza con el mismo movimiento que tengas en la app, o con el que escojas, y puede llevar la letra de la app o la del teléfono.
 
 <!-- /nuevo -->
 
@@ -88,7 +89,7 @@ Toca cada parte para abrirla.
 - Traductor automático: reconoce letras en más de 50 idiomas, del español, el inglés y el japonés al sueco, el griego, el hindi o el tailandés. La primera vez baja de Mozilla el paquete de ese idioma (hasta unos 37 MB) y lo guarda; las siguientes canciones se traducen solas y sin internet. Si Mozilla agrega un idioma, Rocío también lo baja.
 - Se traduce al idioma de la app o al que elijas de 17: los seis de la app, más neerlandés, polaco, rumano, turco, indonesio, vietnamita, ruso, ucraniano, japonés, coreano y chino.
 - Pronunciación del japonés debajo de cada verso.
-- Compartir letra como imagen o como video con la música. Eliges párrafos o versos sueltos, el estilo, el fondo y la forma, y los videos largos se parten para los estados de WhatsApp.
+- Compartir letra como imagen o como video con la música. Eliges párrafos o versos sueltos, el estilo, el fondo y la forma, y los videos largos se parten para los estados de WhatsApp. La letra avanza con el mismo movimiento que tengas en la app, con su tipo de letra o con el del teléfono, y las partes de pura música no se cortan.
 
 </details>
 
